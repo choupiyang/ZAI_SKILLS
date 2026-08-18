@@ -1,3 +1,5 @@
+
+
 # ZAI_SKILLS - Claude Code Skills Collection
 
 A comprehensive collection of 48+ Claude Code skills for AI-powered development, content creation, and automation.
@@ -8,7 +10,7 @@ A comprehensive collection of 48+ Claude Code skills for AI-powered development,
 
 ```bash
 # Clone this repository to your skills directory
-git clone https://github.com/choupiyang/ZAI_SKILLS.git ~/.claude/skills/temp
+git clone https://github.com/choupiyang/ZAI_SKILLS.git ~/.claude/skills/ZAI_SKILLS
 # Or copy individual skills to ~/.claude/skills/
 ```
 
